@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Español Fácil</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav style="justify-content: flex-end;">
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="body-registro" style="min-height: 80vh; background: transparent; display: flex; justify-content: center; align-items: center;">
+
+        <div class="formulario-container">
+            <div class="logo-form">¿Tienes dudas?</div>
+
+            <p style="margin-bottom: 20px; color: #666; text-align: center;">
+                Escríbenos y te responderemos pronto.
+            </p>
+
+            <form id="contact-form">
+
+                <div class="input-group">
+                    <label for="nombre">Nombre completo *</label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ej: Juan Pérez" 
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="email-contacto">Correo electrónico *</label>
+                    <input 
+                        type="email" 
+                        id="email-contacto" 
+                        name="email" 
+                        placeholder="tu@correo.com" 
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="mensaje">Tu mensaje *</label>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        class="mensaje-area" 
+                        placeholder="Escribe aquí tu duda..." 
+                        style="height: 100px; resize: none;" 
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    Enviar Mensaje
+                </button>
+            </form>
+
+            <div id="feedback-contacto"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Español Fácil. Diseñado para estudiantes en Francia.</p>
+    </footer>
+
+    <script src="scripts/contacto.js"></script>
+</body>
+</html>

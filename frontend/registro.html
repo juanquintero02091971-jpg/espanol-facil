@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción - Español Fácil</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body class="body-registro" style="min-height: 80vh; background: transparent; display: flex; justify-content: center; align-items: center;">
+
+    <div class="formulario-container" id="registro-directo">
+        <div class="logo-form">Plataforma de Inscripción</div>
+
+        <p style="margin-bottom: 20px; color: #666; text-align: center;">
+            Elige tu nivel y comienza a aprender español hoy mismo.
+        </p>
+
+        <form id="form-registro-spa">
+
+            <div class="input-group form-grupo">
+                <label for="input-spa-nombre">Nombre completo *</label>
+                <input 
+                    type="text" 
+                    id="input-spa-nombre" 
+                    name="nombre" 
+                    class="form-control" 
+                    placeholder="Ej: Juan Pérez" 
+                    required
+                >
+            </div>
+
+            <div class="input-group form-grupo">
+                <label for="email">Correo electrónico *</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    class="form-control" 
+                    placeholder="tu@correo.com" 
+                    required
+                >
+            </div>
+
+            <div class="input-group form-grupo">
+                <label for="select-spa-nivel">Selecciona tu nivel de interés *</label>
+                <select 
+                    id="select-spa-nivel" 
+                    name="nivel" 
+                    class="form-control" 
+                    required
+                >
+                    <option value="primeros-pasos">Introducción (Primeros Pasos)</option>
+                    <option value="basico">Básico (A1-A2)</option>
+                    <option value="intermedio">Intermedio (B1-B2)</option>
+                    <option value="avanzado">Avanzado (C1)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-enviar">
+                Confirmar Inscripción
+            </button>
+        </form>
+
+        <div id="feedback-registro-spa"></div>
+    </div>
+
+    <script src="scripts/registro.js"></script>
+</body>
+</html>
