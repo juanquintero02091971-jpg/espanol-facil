@@ -8,349 +8,422 @@
     <link rel="stylesheet" href="styles/styles.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
+
 <body>
 
-<main class="main-container">
+    <main class="main-container">
 
-    <div class="contenedor-regresar-global" style="margin-bottom: 20px; text-align: left; width: 100%;">
-        <a href="index.html" class="btn-volver">⬅ Volver al Inicio</a>
-    </div>
-
-    <nav class="tabs-navigation">
-        <button id="btn-introduccion" class="tab-btn" data-nivel="introduccion">Primeros Pasos</button>
-        <button id="btn-basico" class="tab-btn" data-nivel="basico">Nivel Básico</button>
-        <button id="btn-intensivo" class="tab-btn" data-nivel="intensivo">Nivel Intermedio</button>
-        <button id="btn-avanzado" class="tab-btn" data-nivel="avanzado">Nivel Avanzado</button>
-    </nav>
-
-    <!-- =====================================================
-         PRIMEROS PASOS
-    ====================================================== -->
-    <section id="panel-introduccion" class="panel-contenido" style="display: block;">
-        <div class="header-modulo">
-            <h1>El Abecedario en Español</h1>
-            <p>Haz clic en cada letra para escuchar su pronunciación real nativa.</p>
+        <!-- BOTÓN PARA VOLVER A LA PÁGINA PRINCIPAL -->
+        <div class="contenedor-regresar-global" style="margin-bottom: 25px; text-align: left; width: 100%;">
+            <a href="index.html" class="btn-volver" style="
+                display: inline-block;
+                background: #e0f2fe;
+                color: #0369a1;
+                padding: 10px 18px;
+                border-radius: 999px;
+                text-decoration: none;
+                font-weight: 800;
+                border: 1px solid #bae6fd;
+                box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+            ">
+                ⬅ Volver a la página principal
+            </a>
         </div>
 
-        <div id="box-letras-dinamicas" class="grid-alfabeto"></div>
+        <nav class="tabs-navigation">
+            <button id="btn-introduccion" class="tab-btn" data-nivel="introduccion">Primeros Pasos</button>
+            <button id="btn-basico" class="tab-btn" data-nivel="basico">Nivel Básico</button>
+            <button id="btn-intensivo" class="tab-btn" data-nivel="intensivo">Nivel Intermedio</button>
+            <button id="btn-avanzado" class="tab-btn" data-nivel="avanzado">Nivel Avanzado</button>
+        </nav>
 
-        <div class="seccion-vocabulario-visual">
-            <div class="header-visual">
-                <h2>💡 Palabras de Ejemplo A-Z</h2>
-                <p>Asocia cada letra con una imagen real y amplía tu vocabulario en español.</p>
+        <!-- =====================================================
+             PRIMEROS PASOS
+        ====================================================== -->
+        <section id="panel-introduccion" class="panel-contenido" style="display: block;">
+            <div class="header-modulo">
+                <h1>El Abecedario en Español</h1>
+                <p>Haz clic en cada letra para escuchar su pronunciación real nativa.</p>
             </div>
 
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">A a</span><div class="contenedor-foto"><img src="img/avion.png" alt="Avión"></div><p class="palabra-espanol">Avión</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Avión')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">B b</span><div class="contenedor-foto"><img src="img/barco.png" alt="Barco"></div><p class="palabra-espanol">Barco</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Barco')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">C c</span><div class="contenedor-foto"><img src="img/casa.png" alt="Casa"></div><p class="palabra-espanol">Casa</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Casa')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">D d</span><div class="contenedor-foto"><img src="img/dado.png" alt="Dado"></div><p class="palabra-espanol">Dado</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Dado')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">E e</span><div class="contenedor-foto"><img src="img/elefante.png" alt="Elefante"></div><p class="palabra-espanol">Elefante</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Elefante')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">F f</span><div class="contenedor-foto"><img src="img/flor.png" alt="Flor"></div><p class="palabra-espanol">Flor</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Flor')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">G g</span><div class="contenedor-foto"><img src="img/gato.png" alt="Gato"></div><p class="palabra-espanol">Gato</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Gato')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">H h</span><div class="contenedor-foto"><img src="img/huevo.png" alt="Huevo"></div><p class="palabra-espanol">Huevo</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Huevo')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">I i</span><div class="contenedor-foto"><img src="img/isla.png" alt="Isla"></div><p class="palabra-espanol">Isla</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Isla')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">J j</span><div class="contenedor-foto"><img src="img/jirafa.png" alt="Jirafa"></div><p class="palabra-espanol">Jirafa</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Jirafa')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">K k</span><div class="contenedor-foto"><img src="img/koala.png" alt="Koala"></div><p class="palabra-espanol">Koala</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Koala')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">L l</span><div class="contenedor-foto"><img src="img/luna.png" alt="Luna"></div><p class="palabra-espanol">Luna</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Luna')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">M m</span><div class="contenedor-foto"><img src="img/manzana.png" alt="Manzana"></div><p class="palabra-espanol">Manzana</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Manzana')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">N n</span><div class="contenedor-foto"><img src="img/nube.png" alt="Nube"></div><p class="palabra-espanol">Nube</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Nube')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Ñ ñ</span><div class="contenedor-foto"><img src="img/nyandu.png" alt="Ñandú"></div><p class="palabra-espanol">Ñandú</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Ñandú')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">O o</span><div class="contenedor-foto"><img src="img/oso.png" alt="Oso"></div><p class="palabra-espanol">Oso</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Oso')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">P p</span><div class="contenedor-foto"><img src="img/perro.png" alt="Perro"></div><p class="palabra-espanol">Perro</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Perro')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Q q</span><div class="contenedor-foto"><img src="img/queso.png" alt="Queso"></div><p class="palabra-espanol">Queso</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Queso')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">R r</span><div class="contenedor-foto"><img src="img/raton.png" alt="Ratón"></div><p class="palabra-espanol">Ratón</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Ratón')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">S s</span><div class="contenedor-foto"><img src="img/sol.png" alt="Sol"></div><p class="palabra-espanol">Sol</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Sol')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">T t</span><div class="contenedor-foto"><img src="img/tren.png" alt="Tren"></div><p class="palabra-espanol">Tren</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Tren')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">U u</span><div class="contenedor-foto"><img src="img/uva.png" alt="Uva"></div><p class="palabra-espanol">Uva</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Uva')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">V v</span><div class="contenedor-foto"><img src="img/vaca.png" alt="Vaca"></div><p class="palabra-espanol">Vaca</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Vaca')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">W w</span><div class="contenedor-foto"><img src="img/wifi.png" alt="Wi-Fi"></div><p class="palabra-espanol">Wi-Fi</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Wi-Fi')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">X x</span><div class="contenedor-foto"><img src="img/xilofono.png" alt="Xilófono"></div><p class="palabra-espanol">Xilófono</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Xilófono')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Y y</span><div class="contenedor-foto"><img src="img/yate.png" alt="Yate"></div><p class="palabra-espanol">Yate</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Yate')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Z z</span><div class="contenedor-foto"><img src="img/zorro.png" alt="Zorro"></div><p class="palabra-espanol">Zorro</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Zorro')">🔊 Escuchar</button></div>
+            <div id="box-letras-dinamicas" class="grid-alfabeto"></div>
+
+            <div class="seccion-vocabulario-visual">
+                <div class="header-visual">
+                    <h2>💡 Palabras de Ejemplo A-Z</h2>
+                    <p>Asocia cada letra con una imagen real y amplía tu vocabulario en español.</p>
+                </div>
+
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">A a</span><div class="contenedor-foto"><img src="img/avion.png" alt="Avión"></div><p class="palabra-espanol">Avión</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Avión')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">B b</span><div class="contenedor-foto"><img src="img/barco.png" alt="Barco"></div><p class="palabra-espanol">Barco</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Barco')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">C c</span><div class="contenedor-foto"><img src="img/casa.png" alt="Casa"></div><p class="palabra-espanol">Casa</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Casa')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">D d</span><div class="contenedor-foto"><img src="img/dado.png" alt="Dado"></div><p class="palabra-espanol">Dado</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Dado')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">E e</span><div class="contenedor-foto"><img src="img/elefante.png" alt="Elefante"></div><p class="palabra-espanol">Elefante</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Elefante')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">F f</span><div class="contenedor-foto"><img src="img/flor.png" alt="Flor"></div><p class="palabra-espanol">Flor</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Flor')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">G g</span><div class="contenedor-foto"><img src="img/gato.png" alt="Gato"></div><p class="palabra-espanol">Gato</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Gato')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">H h</span><div class="contenedor-foto"><img src="img/huevo.png" alt="Huevo"></div><p class="palabra-espanol">Huevo</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Huevo')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">I i</span><div class="contenedor-foto"><img src="img/isla.png" alt="Isla"></div><p class="palabra-espanol">Isla</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Isla')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">J j</span><div class="contenedor-foto"><img src="img/jirafa.png" alt="Jirafa"></div><p class="palabra-espanol">Jirafa</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Jirafa')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">K k</span><div class="contenedor-foto"><img src="img/koala.png" alt="Koala"></div><p class="palabra-espanol">Koala</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Koala')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">L l</span><div class="contenedor-foto"><img src="img/luna.png" alt="Luna"></div><p class="palabra-espanol">Luna</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Luna')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">M m</span><div class="contenedor-foto"><img src="img/manzana.png" alt="Manzana"></div><p class="palabra-espanol">Manzana</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Manzana')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">N n</span><div class="contenedor-foto"><img src="img/nube.png" alt="Nube"></div><p class="palabra-espanol">Nube</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Nube')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Ñ ñ</span><div class="contenedor-foto"><img src="img/nyandu.png" alt="Ñandú"></div><p class="palabra-espanol">Ñandú</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Ñandú')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">O o</span><div class="contenedor-foto"><img src="img/oso.png" alt="Oso"></div><p class="palabra-espanol">Oso</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Oso')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">P p</span><div class="contenedor-foto"><img src="img/perro.png" alt="Perro"></div><p class="palabra-espanol">Perro</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Perro')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Q q</span><div class="contenedor-foto"><img src="img/queso.png" alt="Queso"></div><p class="palabra-espanol">Queso</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Queso')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">R r</span><div class="contenedor-foto"><img src="img/raton.png" alt="Ratón"></div><p class="palabra-espanol">Ratón</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Ratón')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">S s</span><div class="contenedor-foto"><img src="img/sol.png" alt="Sol"></div><p class="palabra-espanol">Sol</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Sol')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">T t</span><div class="contenedor-foto"><img src="img/tren.png" alt="Tren"></div><p class="palabra-espanol">Tren</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Tren')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">U u</span><div class="contenedor-foto"><img src="img/uva.png" alt="Uva"></div><p class="palabra-espanol">Uva</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Uva')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">V v</span><div class="contenedor-foto"><img src="img/vaca.png" alt="Vaca"></div><p class="palabra-espanol">Vaca</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Vaca')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">W w</span><div class="contenedor-foto"><img src="img/wifi.png" alt="Wi-Fi"></div><p class="palabra-espanol">Wi-Fi</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Wi-Fi')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">X x</span><div class="contenedor-foto"><img src="img/xilofono.png" alt="Xilófono"></div><p class="palabra-espanol">Xilófono</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Xilófono')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Y y</span><div class="contenedor-foto"><img src="img/yate.png" alt="Yate"></div><p class="palabra-espanol">Yate</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Yate')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Z z</span><div class="contenedor-foto"><img src="img/zorro.png" alt="Zorro"></div><p class="palabra-espanol">Zorro</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Zorro')">🔊 Escuchar</button></div>
+                </div>
             </div>
-        </div>
 
-        <div class="seccion-tarjetas">
-            <h2>🃏 Tarjetas de Práctica Rápida</h2>
-            <p style="text-align: center; color: #64748b; margin-bottom: 25px;">
-                Haz clic en cada tarjeta para escuchar su pronunciación y descubrir su significado en francés.
-            </p>
-            <div class="flashcards-container">
-                <div class="flashcard" onclick="voltearYHablar(this, 'Hola', 'Bonjour')"><div class="card-inner"><div class="card-face card-front"><span class="idioma-tag">Español</span><p class="palabra">Hola</p><span class="icono-audio">🔊 Escuchar</span></div><div class="card-face card-back"><span class="idioma-tag">Francés</span><p class="palabra">Bonjour</p><span class="icono-audio">🔊 Écouter</span></div></div></div>
-                <div class="flashcard" onclick="voltearYHablar(this, 'Gracias', 'Merci')"><div class="card-inner"><div class="card-face card-front"><span class="idioma-tag">Español</span><p class="palabra">Gracias</p><span class="icono-audio">🔊 Escuchar</span></div><div class="card-face card-back"><span class="idioma-tag">Francés</span><p class="palabra">Merci</p><span class="icono-audio">🔊 Écouter</span></div></div></div>
-                <div class="flashcard" onclick="voltearYHablar(this, 'Adiós', 'Au revoir')"><div class="card-inner"><div class="card-face card-front"><span class="idioma-tag">Español</span><p class="palabra">Adiós</p><span class="icono-audio">🔊 Escuchar</span></div><div class="card-face card-back"><span class="idioma-tag">Francés</span><p class="palabra">Au revoir</p><span class="icono-audio">🔊 Écouter</span></div></div></div>
-                <div class="flashcard" onclick="voltearYHablar(this, 'Por favor', 'S’il vous plaît')"><div class="card-inner"><div class="card-face card-front"><span class="idioma-tag">Español</span><p class="palabra">Por favor</p><span class="icono-audio">🔊 Escuchar</span></div><div class="card-face card-back"><span class="idioma-tag">Francés</span><p class="palabra">S’il vous plaît</p><span class="icono-audio">🔊 Écouter</span></div></div></div>
+            <div class="seccion-tarjetas">
+                <h2>🃏 Tarjetas de Práctica Rápida</h2>
+                <p style="text-align: center; color: #64748b; margin-bottom: 25px;">
+                    Haz clic en cada tarjeta para escuchar su pronunciación y descubrir su significado en francés.
+                </p>
+
+                <div class="flashcards-container">
+                    <div class="flashcard" onclick="voltearYHablar(this, 'Hola', 'Bonjour')">
+                        <div class="card-inner">
+                            <div class="card-face card-front">
+                                <span class="idioma-tag">Español</span>
+                                <p class="palabra">Hola</p>
+                                <span class="icono-audio">🔊 Escuchar</span>
+                            </div>
+                            <div class="card-face card-back">
+                                <span class="idioma-tag">Francés</span>
+                                <p class="palabra">Bonjour</p>
+                                <span class="icono-audio">🔊 Écouter</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="voltearYHablar(this, 'Gracias', 'Merci')">
+                        <div class="card-inner">
+                            <div class="card-face card-front">
+                                <span class="idioma-tag">Español</span>
+                                <p class="palabra">Gracias</p>
+                                <span class="icono-audio">🔊 Escuchar</span>
+                            </div>
+                            <div class="card-face card-back">
+                                <span class="idioma-tag">Francés</span>
+                                <p class="palabra">Merci</p>
+                                <span class="icono-audio">🔊 Écouter</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="voltearYHablar(this, 'Adiós', 'Au revoir')">
+                        <div class="card-inner">
+                            <div class="card-face card-front">
+                                <span class="idioma-tag">Español</span>
+                                <p class="palabra">Adiós</p>
+                                <span class="icono-audio">🔊 Escuchar</span>
+                            </div>
+                            <div class="card-face card-back">
+                                <span class="idioma-tag">Francés</span>
+                                <p class="palabra">Au revoir</p>
+                                <span class="icono-audio">🔊 Écouter</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard" onclick="voltearYHablar(this, 'Por favor', 'S’il vous plaît')">
+                        <div class="card-inner">
+                            <div class="card-face card-front">
+                                <span class="idioma-tag">Español</span>
+                                <p class="palabra">Por favor</p>
+                                <span class="icono-audio">🔊 Escuchar</span>
+                            </div>
+                            <div class="card-face card-back">
+                                <span class="idioma-tag">Francés</span>
+                                <p class="palabra">S’il vous plaît</p>
+                                <span class="icono-audio">🔊 Écouter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="seccion-video">
-            <h2>📺 Video de la Clase Explicativa</h2>
-            <div class="video-responsive-container"></div>
-        </div>
-
-        <div class="seccion-quiz">
-            <h2>📝 Evaluación Express</h2>
-            <div class="quiz-box">
-                <p class="pregunta">¿Cómo dices tu nacionalidad de forma permanente? «Yo ___ de Francia»</p>
-                <button class="quiz-btn" onclick="evaluarTestExpress(this, true)">soy</button>
-                <button class="quiz-btn" onclick="evaluarTestExpress(this, false)">estoy</button>
-                <div id="quiz-feedback-box"></div>
+            <div class="seccion-video">
+                <h2>📺 Video de la Clase Explicativa</h2>
+                <div class="video-responsive-container"></div>
             </div>
-        </div>
-    </section>
 
-    <!-- =====================================================
-         NIVEL BÁSICO
-    ====================================================== -->
-    <section id="panel-basico" class="panel-contenido" style="display: none;">
-        <div class="header-modulo">
-            <h1>📘 Nivel Básico A1-A2</h1>
-            <p>Aprende a presentarte, saludar, hablar de tu familia, tus gustos y situaciones simples.</p>
-        </div>
-
-        <div class="seccion-vocabulario-visual">
-            <h2>👋 1. Saludos y presentación</h2>
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">Saludo</span><p class="palabra-espanol">Hola, ¿cómo estás?</p><p>Bonjour, comment ça va ?</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Hola, ¿cómo estás?')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Nombre</span><p class="palabra-espanol">Me llamo Juan.</p><p>Je m’appelle Juan.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Me llamo Juan')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Origen</span><p class="palabra-espanol">Soy de Francia.</p><p>Je suis de France.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Soy de Francia')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Edad</span><p class="palabra-espanol">Tengo treinta años.</p><p>J’ai trente ans.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Tengo treinta años')">🔊 Escuchar</button></div>
+            <div class="seccion-quiz">
+                <h2>📝 Evaluación Express</h2>
+                <div class="quiz-box">
+                    <p class="pregunta">¿Cómo dices tu nacionalidad de forma permanente? «Yo ___ de Francia»</p>
+                    <button class="quiz-btn" onclick="evaluarTestExpress(this, true)">soy</button>
+                    <button class="quiz-btn" onclick="evaluarTestExpress(this, false)">estoy</button>
+                    <div id="quiz-feedback-box"></div>
+                </div>
             </div>
-        </div>
+        </section>
 
-        <div class="seccion-tarjetas">
-            <h2>🧍 2. Presentarse en español</h2>
-            <p><strong>Español:</strong> Hola, me llamo Paul. Soy de Francia. Vivo en París. Estoy aprendiendo español porque me gusta viajar.</p>
-            <p><strong>Francés:</strong> Bonjour, je m’appelle Paul. Je suis de France. J’habite à Paris. J’apprends l’espagnol parce que j’aime voyager.</p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Hola, me llamo Paul. Soy de Francia. Vivo en París. Estoy aprendiendo español porque me gusta viajar.')">🔊 Escuchar presentación</button>
-        </div>
-
-        <div class="seccion-vocabulario-visual">
-            <h2>👨‍👩‍👧 3. La familia</h2>
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">Padre</span><p class="palabra-espanol">Mi padre</p><p>Mon père</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi padre')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Madre</span><p class="palabra-espanol">Mi madre</p><p>Ma mère</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi madre')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Hermano</span><p class="palabra-espanol">Mi hermano</p><p>Mon frère</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi hermano')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Hermana</span><p class="palabra-espanol">Mi hermana</p><p>Ma sœur</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi hermana')">🔊 Escuchar</button></div>
+        <!-- =====================================================
+             NIVEL BÁSICO
+        ====================================================== -->
+        <section id="panel-basico" class="panel-contenido" style="display: none;">
+            <div class="header-modulo">
+                <h1>📘 Nivel Básico A1-A2</h1>
+                <p>Aprende a presentarte, saludar, hablar de tu familia, tus gustos y situaciones simples.</p>
             </div>
-        </div>
 
-        <div class="seccion-vocabulario-visual">
-            <h2>🎨 4. Colores y números</h2>
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">Rojo</span><p class="palabra-espanol">El color rojo</p><p>La couleur rouge</p><button class="btn-audio-pequeno" onclick="reproducirTexto('El color rojo')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Azul</span><p class="palabra-espanol">El color azul</p><p>La couleur bleue</p><button class="btn-audio-pequeno" onclick="reproducirTexto('El color azul')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Uno</span><p class="palabra-espanol">Uno, dos, tres</p><p>Un, deux, trois</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Uno, dos, tres')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Diez</span><p class="palabra-espanol">Diez, veinte, treinta</p><p>Dix, vingt, trente</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Diez, veinte, treinta')">🔊 Escuchar</button></div>
+            <div class="seccion-vocabulario-visual">
+                <h2>👋 1. Saludos y presentación</h2>
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">Saludo</span><p class="palabra-espanol">Hola, ¿cómo estás?</p><p>Bonjour, comment ça va ?</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Hola, ¿cómo estás?')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Nombre</span><p class="palabra-espanol">Me llamo Juan.</p><p>Je m’appelle Juan.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Me llamo Juan')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Origen</span><p class="palabra-espanol">Soy de Francia.</p><p>Je suis de France.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Soy de Francia')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Edad</span><p class="palabra-espanol">Tengo treinta años.</p><p>J’ai trente ans.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Tengo treinta años')">🔊 Escuchar</button></div>
+                </div>
             </div>
-        </div>
 
-        <div class="seccion-tarjetas">
-            <h2>📚 5. Verbos básicos: ser, estar y tener</h2>
-            <p><strong>Ser:</strong> Yo soy estudiante. / Je suis étudiant.</p>
-            <p><strong>Estar:</strong> Yo estoy en casa. / Je suis à la maison.</p>
-            <p><strong>Tener:</strong> Yo tengo un libro. / J’ai un livre.</p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Yo soy estudiante. Yo estoy en casa. Yo tengo un libro.')">🔊 Escuchar ejemplos</button>
-        </div>
-
-        <div class="seccion-tarjetas">
-            <h2>💬 6. Diálogo básico</h2>
-            <p><strong>Ana:</strong> Hola, buenos días.</p>
-            <p><strong>Paul:</strong> Hola. ¿Cómo estás?</p>
-            <p><strong>Ana:</strong> Estoy bien, gracias. ¿Y tú?</p>
-            <p><strong>Paul:</strong> Muy bien. Me llamo Paul y soy de Francia.</p>
-            <p><strong>Ana:</strong> Encantada de conocerte.</p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Hola, buenos días. Hola. ¿Cómo estás? Estoy bien, gracias. ¿Y tú? Muy bien. Me llamo Paul y soy de Francia. Encantada de conocerte.')">🔊 Escuchar diálogo</button>
-        </div>
-
-        <div class="seccion-quiz">
-            <h2>✅ 7. Ejercicio básico</h2>
-            <div class="quiz-box">
-                <p class="pregunta">Completa: Yo ___ de Francia.</p>
-                <button class="quiz-btn" onclick="reproducirTexto('Correcto. Yo soy de Francia.')">soy</button>
-                <button class="quiz-btn" onclick="reproducirTexto('No. Para origen usamos soy.')">estoy</button>
-                <br><br>
-                <details>
-                    <summary>Ver explicación</summary>
-                    <p>Para hablar del origen o nacionalidad usamos el verbo <strong>ser</strong>: Yo soy de Francia.</p>
-                </details>
+            <div class="seccion-tarjetas">
+                <h2>🧍 2. Presentarse en español</h2>
+                <p><strong>Español:</strong> Hola, me llamo Paul. Soy de Francia. Vivo en París. Estoy aprendiendo español porque me gusta viajar.</p>
+                <p><strong>Francés:</strong> Bonjour, je m’appelle Paul. Je suis de France. J’habite à Paris. J’apprends l’espagnol parce que j’aime voyager.</p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Hola, me llamo Paul. Soy de Francia. Vivo en París. Estoy aprendiendo español porque me gusta viajar.')">🔊 Escuchar presentación</button>
             </div>
-        </div>
-    </section>
 
-    <!-- =====================================================
-         NIVEL INTERMEDIO
-    ====================================================== -->
-    <section id="panel-intensivo" class="panel-contenido" style="display: none;">
-        <div class="header-modulo">
-            <h1>🚀 Nivel Intermedio B1-B2</h1>
-            <p>Mejora tu fluidez, aprende a conversar con seguridad y usa tiempos verbales en situaciones reales.</p>
-        </div>
-
-        <div class="seccion-vocabulario-visual">
-            <h2>🗣️ 1. Conversaciones reales</h2>
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">Opinión</span><p class="palabra-espanol">Creo que es interesante.</p><p>Je crois que c’est intéressant.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Creo que es interesante')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Acuerdo</span><p class="palabra-espanol">Estoy de acuerdo contigo.</p><p>Je suis d’accord avec toi.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Estoy de acuerdo contigo')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Duda</span><p class="palabra-espanol">No estoy seguro.</p><p>Je ne suis pas sûr.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('No estoy seguro')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Preferencia</span><p class="palabra-espanol">Prefiero viajar en tren.</p><p>Je préfère voyager en train.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Prefiero viajar en tren')">🔊 Escuchar</button></div>
+            <div class="seccion-vocabulario-visual">
+                <h2>👨‍👩‍👧 3. La familia</h2>
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">Padre</span><p class="palabra-espanol">Mi padre</p><p>Mon père</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi padre')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Madre</span><p class="palabra-espanol">Mi madre</p><p>Ma mère</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi madre')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Hermano</span><p class="palabra-espanol">Mi hermano</p><p>Mon frère</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi hermano')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Hermana</span><p class="palabra-espanol">Mi hermana</p><p>Ma sœur</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Mi hermana')">🔊 Escuchar</button></div>
+                </div>
             </div>
-        </div>
 
-        <div class="seccion-vocabulario-visual">
-            <h2>✈️ 2. Vocabulario de viajes</h2>
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">Hotel</span><p class="palabra-espanol">Tengo una reserva en el hotel.</p><p>J’ai une réservation à l’hôtel.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Tengo una reserva en el hotel')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Museo</span><p class="palabra-espanol">Quiero visitar un museo.</p><p>Je veux visiter un musée.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Quiero visitar un museo')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Restaurante</span><p class="palabra-espanol">Busco un restaurante típico.</p><p>Je cherche un restaurant typique.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Busco un restaurante típico')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Dirección</span><p class="palabra-espanol">¿Dónde está la estación?</p><p>Où est la gare ?</p><button class="btn-audio-pequeno" onclick="reproducirTexto('¿Dónde está la estación?')">🔊 Escuchar</button></div>
+            <div class="seccion-vocabulario-visual">
+                <h2>🎨 4. Colores y números</h2>
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">Rojo</span><p class="palabra-espanol">El color rojo</p><p>La couleur rouge</p><button class="btn-audio-pequeno" onclick="reproducirTexto('El color rojo')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Azul</span><p class="palabra-espanol">El color azul</p><p>La couleur bleue</p><button class="btn-audio-pequeno" onclick="reproducirTexto('El color azul')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Uno</span><p class="palabra-espanol">Uno, dos, tres</p><p>Un, deux, trois</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Uno, dos, tres')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Diez</span><p class="palabra-espanol">Diez, veinte, treinta</p><p>Dix, vingt, trente</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Diez, veinte, treinta')">🔊 Escuchar</button></div>
+                </div>
             </div>
-        </div>
 
-        <div class="seccion-tarjetas">
-            <h2>⏳ 3. Pasado y futuro</h2>
-            <p><strong>Pasado:</strong> Ayer visité Barcelona con mi familia.</p>
-            <p><strong>Futuro:</strong> Mañana voy a estudiar español durante una hora.</p>
-            <p><strong>Francés:</strong> Hier, j’ai visité Barcelone avec ma famille. Demain, je vais étudier l’espagnol pendant une heure.</p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Ayer visité Barcelona con mi familia. Mañana voy a estudiar español durante una hora.')">🔊 Escuchar ejemplos</button>
-        </div>
-
-        <div class="seccion-tarjetas">
-            <h2>📖 4. Lectura intermedia</h2>
-            <p>
-                Ayer viajé a Barcelona con mi familia. Caminamos por la ciudad, visitamos un museo
-                y comimos en un restaurante típico. Hoy quiero practicar más español porque necesito
-                hablar con más seguridad durante mis viajes.
-            </p>
-            <br>
-            <p>
-                <strong>Francés:</strong> Hier, j’ai voyagé à Barcelone avec ma famille. Nous avons marché
-                dans la ville, visité un musée et mangé dans un restaurant typique.
-            </p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Ayer viajé a Barcelona con mi familia. Caminamos por la ciudad, visitamos un museo y comimos en un restaurante típico. Hoy quiero practicar más español porque necesito hablar con más seguridad durante mis viajes.')">🔊 Escuchar lectura</button>
-        </div>
-
-        <div class="seccion-tarjetas">
-            <h2>💬 5. Diálogo en un restaurante</h2>
-            <p><strong>Camarero:</strong> Buenas tardes. ¿Qué desean comer?</p>
-            <p><strong>Cliente:</strong> Quiero probar un plato típico.</p>
-            <p><strong>Camarero:</strong> Tenemos paella, tortilla y gazpacho.</p>
-            <p><strong>Cliente:</strong> Perfecto. Quiero una paella, por favor.</p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Buenas tardes. ¿Qué desean comer? Quiero probar un plato típico. Tenemos paella, tortilla y gazpacho. Perfecto. Quiero una paella, por favor.')">🔊 Escuchar diálogo</button>
-        </div>
-
-        <div class="seccion-quiz">
-            <h2>✅ 6. Comprensión</h2>
-            <div class="quiz-box">
-                <p class="pregunta">En la lectura, ¿qué ciudad visitó la familia?</p>
-                <button class="quiz-btn" onclick="reproducirTexto('Correcto. La familia visitó Barcelona.')">Barcelona</button>
-                <button class="quiz-btn" onclick="reproducirTexto('No. La respuesta correcta es Barcelona.')">Madrid</button>
-                <button class="quiz-btn" onclick="reproducirTexto('No. La respuesta correcta es Barcelona.')">Valencia</button>
-                <br><br>
-                <details>
-                    <summary>Ver respuesta</summary>
-                    <p>La familia visitó <strong>Barcelona</strong>.</p>
-                </details>
+            <div class="seccion-tarjetas">
+                <h2>📚 5. Verbos básicos: ser, estar y tener</h2>
+                <p><strong>Ser:</strong> Yo soy estudiante. / Je suis étudiant.</p>
+                <p><strong>Estar:</strong> Yo estoy en casa. / Je suis à la maison.</p>
+                <p><strong>Tener:</strong> Yo tengo un libro. / J’ai un livre.</p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Yo soy estudiante. Yo estoy en casa. Yo tengo un libro.')">🔊 Escuchar ejemplos</button>
             </div>
-        </div>
-    </section>
 
-    <!-- =====================================================
-         NIVEL AVANZADO
-    ====================================================== -->
-    <section id="panel-avanzado" class="panel-contenido" style="display: none;">
-        <div class="header-modulo">
-            <h1>🎓 Nivel Avanzado C1</h1>
-            <p>Perfecciona tu expresión oral, mejora tu comprensión y aprende expresiones naturales del español.</p>
-        </div>
-
-        <div class="seccion-vocabulario-visual">
-            <h2>🌍 1. Expresiones avanzadas</h2>
-            <div class="grid-vocabulario-visual">
-                <div class="tarjeta-visual"><span class="letra-guia">Opinión</span><p class="palabra-espanol">Desde mi punto de vista...</p><p>De mon point de vue...</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Desde mi punto de vista')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Importancia</span><p class="palabra-espanol">Me parece fundamental.</p><p>Il me semble fondamental.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Me parece fundamental')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Contraste</span><p class="palabra-espanol">Sin embargo...</p><p>Cependant...</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Sin embargo')">🔊 Escuchar</button></div>
-                <div class="tarjeta-visual"><span class="letra-guia">Conclusión</span><p class="palabra-espanol">En conclusión...</p><p>En conclusion...</p><button class="btn-audio-pequeno" onclick="reproducirTexto('En conclusión')">🔊 Escuchar</button></div>
+            <div class="seccion-tarjetas">
+                <h2>💬 6. Diálogo básico</h2>
+                <p><strong>Ana:</strong> Hola, buenos días.</p>
+                <p><strong>Paul:</strong> Hola. ¿Cómo estás?</p>
+                <p><strong>Ana:</strong> Estoy bien, gracias. ¿Y tú?</p>
+                <p><strong>Paul:</strong> Muy bien. Me llamo Paul y soy de Francia.</p>
+                <p><strong>Ana:</strong> Encantada de conocerte.</p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Hola, buenos días. Hola. ¿Cómo estás? Estoy bien, gracias. ¿Y tú? Muy bien. Me llamo Paul y soy de Francia. Encantada de conocerte.')">🔊 Escuchar diálogo</button>
             </div>
-        </div>
 
-        <div class="seccion-tarjetas">
-            <h2>🧠 2. Producción oral avanzada</h2>
-            <p>
-                Desde mi punto de vista, aprender español no solo permite comunicarse mejor,
-                sino también descubrir nuevas culturas y crear conexiones personales y profesionales.
-            </p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('Desde mi punto de vista, aprender español no solo permite comunicarse mejor, sino también descubrir nuevas culturas y crear conexiones personales y profesionales.')">🔊 Escuchar producción oral</button>
-        </div>
-
-        <div class="seccion-tarjetas">
-            <h2>🧩 3. Conectores útiles</h2>
-            <p><strong>Para empezar:</strong> En primer lugar...</p>
-            <p><strong>Para añadir:</strong> Además...</p>
-            <p><strong>Para contrastar:</strong> Sin embargo...</p>
-            <p><strong>Para concluir:</strong> En conclusión...</p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('En primer lugar. Además. Sin embargo. En conclusión.')">🔊 Escuchar conectores</button>
-        </div>
-
-        <div class="seccion-tarjetas">
-            <h2>📖 4. Texto avanzado</h2>
-            <p>
-                El aprendizaje de una lengua extranjera representa una oportunidad para ampliar
-                la visión del mundo. En el caso del español, su riqueza cultural y su presencia
-                internacional lo convierten en una herramienta valiosa para la comunicación,
-                el turismo, los estudios y el trabajo.
-            </p>
-            <br>
-            <p>
-                Además, estudiar español permite comprender mejor la diversidad de los países
-                hispanohablantes y establecer vínculos más profundos con sus tradiciones.
-            </p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('El aprendizaje de una lengua extranjera representa una oportunidad para ampliar la visión del mundo. En el caso del español, su riqueza cultural y su presencia internacional lo convierten en una herramienta valiosa para la comunicación, el turismo, los estudios y el trabajo.')">🔊 Escuchar texto</button>
-        </div>
-
-        <div class="seccion-tarjetas">
-            <h2>🎙️ 5. Debate</h2>
-            <p><strong>Tema:</strong> ¿Por qué es importante aprender idiomas hoy en día?</p>
-            <p><strong>Modelo de respuesta:</strong></p>
-            <p>
-                En mi opinión, aprender idiomas es esencial porque facilita la comunicación,
-                abre oportunidades profesionales y nos permite conocer otras culturas.
-            </p>
-            <br>
-            <button class="btn-audio-pequeno" onclick="reproducirTexto('En mi opinión, aprender idiomas es esencial porque facilita la comunicación, abre oportunidades profesionales y nos permite conocer otras culturas.')">🔊 Escuchar modelo</button>
-        </div>
-
-        <div class="seccion-quiz">
-            <h2>✅ 6. Ejercicio avanzado</h2>
-            <div class="quiz-box">
-                <p class="pregunta">Elige el mejor conector para contrastar una idea:</p>
-                <button class="quiz-btn" onclick="reproducirTexto('Correcto. Sin embargo sirve para contrastar una idea.')">Sin embargo</button>
-                <button class="quiz-btn" onclick="reproducirTexto('No. Además sirve para añadir información.')">Además</button>
-                <button class="quiz-btn" onclick="reproducirTexto('No. En conclusión sirve para cerrar una idea.')">En conclusión</button>
-                <br><br>
-                <details>
-                    <summary>Ver explicación</summary>
-                    <p><strong>Sin embargo</strong> se usa para contrastar una idea.</p>
-                </details>
+            <div class="seccion-quiz">
+                <h2>✅ 7. Ejercicio básico</h2>
+                <div class="quiz-box">
+                    <p class="pregunta">Completa: Yo ___ de Francia.</p>
+                    <button class="quiz-btn" onclick="reproducirTexto('Correcto. Yo soy de Francia.')">soy</button>
+                    <button class="quiz-btn" onclick="reproducirTexto('No. Para origen usamos soy.')">estoy</button>
+                    <br><br>
+                    <details>
+                        <summary>Ver explicación</summary>
+                        <p>Para hablar del origen o nacionalidad usamos el verbo <strong>ser</strong>: Yo soy de Francia.</p>
+                    </details>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-</main>
+        <!-- =====================================================
+             NIVEL INTERMEDIO
+        ====================================================== -->
+        <section id="panel-intensivo" class="panel-contenido" style="display: none;">
+            <div class="header-modulo">
+                <h1>🚀 Nivel Intermedio B1-B2</h1>
+                <p>Mejora tu fluidez, aprende a conversar con seguridad y usa tiempos verbales en situaciones reales.</p>
+            </div>
+
+            <div class="seccion-vocabulario-visual">
+                <h2>🗣️ 1. Conversaciones reales</h2>
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">Opinión</span><p class="palabra-espanol">Creo que es interesante.</p><p>Je crois que c’est intéressant.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Creo que es interesante')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Acuerdo</span><p class="palabra-espanol">Estoy de acuerdo contigo.</p><p>Je suis d’accord avec toi.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Estoy de acuerdo contigo')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Duda</span><p class="palabra-espanol">No estoy seguro.</p><p>Je ne suis pas sûr.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('No estoy seguro')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Preferencia</span><p class="palabra-espanol">Prefiero viajar en tren.</p><p>Je préfère voyager en train.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Prefiero viajar en tren')">🔊 Escuchar</button></div>
+                </div>
+            </div>
+
+            <div class="seccion-vocabulario-visual">
+                <h2>✈️ 2. Vocabulario de viajes</h2>
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">Hotel</span><p class="palabra-espanol">Tengo una reserva en el hotel.</p><p>J’ai une réservation à l’hôtel.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Tengo una reserva en el hotel')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Museo</span><p class="palabra-espanol">Quiero visitar un museo.</p><p>Je veux visiter un musée.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Quiero visitar un museo')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Restaurante</span><p class="palabra-espanol">Busco un restaurante típico.</p><p>Je cherche un restaurant typique.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Busco un restaurante típico')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Dirección</span><p class="palabra-espanol">¿Dónde está la estación?</p><p>Où est la gare ?</p><button class="btn-audio-pequeno" onclick="reproducirTexto('¿Dónde está la estación?')">🔊 Escuchar</button></div>
+                </div>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>⏳ 3. Pasado y futuro</h2>
+                <p><strong>Pasado:</strong> Ayer visité Barcelona con mi familia.</p>
+                <p><strong>Futuro:</strong> Mañana voy a estudiar español durante una hora.</p>
+                <p><strong>Francés:</strong> Hier, j’ai visité Barcelone avec ma famille. Demain, je vais étudier l’espagnol pendant une heure.</p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Ayer visité Barcelona con mi familia. Mañana voy a estudiar español durante una hora.')">🔊 Escuchar ejemplos</button>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>📖 4. Lectura intermedia</h2>
+                <p>
+                    Ayer viajé a Barcelona con mi familia. Caminamos por la ciudad, visitamos un museo
+                    y comimos en un restaurante típico. Hoy quiero practicar más español porque necesito
+                    hablar con más seguridad durante mis viajes.
+                </p>
+                <br>
+                <p>
+                    <strong>Francés:</strong> Hier, j’ai voyagé à Barcelone avec ma famille. Nous avons marché
+                    dans la ville, visité un musée et mangé dans un restaurant typique.
+                </p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Ayer viajé a Barcelona con mi familia. Caminamos por la ciudad, visitamos un museo y comimos en un restaurante típico. Hoy quiero practicar más español porque necesito hablar con más seguridad durante mis viajes.')">🔊 Escuchar lectura</button>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>💬 5. Diálogo en un restaurante</h2>
+                <p><strong>Camarero:</strong> Buenas tardes. ¿Qué desean comer?</p>
+                <p><strong>Cliente:</strong> Quiero probar un plato típico.</p>
+                <p><strong>Camarero:</strong> Tenemos paella, tortilla y gazpacho.</p>
+                <p><strong>Cliente:</strong> Perfecto. Quiero una paella, por favor.</p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Buenas tardes. ¿Qué desean comer? Quiero probar un plato típico. Tenemos paella, tortilla y gazpacho. Perfecto. Quiero una paella, por favor.')">🔊 Escuchar diálogo</button>
+            </div>
+
+            <div class="seccion-quiz">
+                <h2>✅ 6. Comprensión</h2>
+                <div class="quiz-box">
+                    <p class="pregunta">En la lectura, ¿qué ciudad visitó la familia?</p>
+                    <button class="quiz-btn" onclick="reproducirTexto('Correcto. La familia visitó Barcelona.')">Barcelona</button>
+                    <button class="quiz-btn" onclick="reproducirTexto('No. La respuesta correcta es Barcelona.')">Madrid</button>
+                    <button class="quiz-btn" onclick="reproducirTexto('No. La respuesta correcta es Barcelona.')">Valencia</button>
+                    <br><br>
+                    <details>
+                        <summary>Ver respuesta</summary>
+                        <p>La familia visitó <strong>Barcelona</strong>.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             NIVEL AVANZADO
+        ====================================================== -->
+        <section id="panel-avanzado" class="panel-contenido" style="display: none;">
+            <div class="header-modulo">
+                <h1>🎓 Nivel Avanzado C1</h1>
+                <p>Perfecciona tu expresión oral, mejora tu comprensión y aprende expresiones naturales del español.</p>
+            </div>
+
+            <div class="seccion-vocabulario-visual">
+                <h2>🌍 1. Expresiones avanzadas</h2>
+                <div class="grid-vocabulario-visual">
+                    <div class="tarjeta-visual"><span class="letra-guia">Opinión</span><p class="palabra-espanol">Desde mi punto de vista...</p><p>De mon point de vue...</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Desde mi punto de vista')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Importancia</span><p class="palabra-espanol">Me parece fundamental.</p><p>Il me semble fondamental.</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Me parece fundamental')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Contraste</span><p class="palabra-espanol">Sin embargo...</p><p>Cependant...</p><button class="btn-audio-pequeno" onclick="reproducirTexto('Sin embargo')">🔊 Escuchar</button></div>
+                    <div class="tarjeta-visual"><span class="letra-guia">Conclusión</span><p class="palabra-espanol">En conclusión...</p><p>En conclusion...</p><button class="btn-audio-pequeno" onclick="reproducirTexto('En conclusión')">🔊 Escuchar</button></div>
+                </div>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>🧠 2. Producción oral avanzada</h2>
+                <p>
+                    Desde mi punto de vista, aprender español no solo permite comunicarse mejor,
+                    sino también descubrir nuevas culturas y crear conexiones personales y profesionales.
+                </p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('Desde mi punto de vista, aprender español no solo permite comunicarse mejor, sino también descubrir nuevas culturas y crear conexiones personales y profesionales.')">🔊 Escuchar producción oral</button>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>🧩 3. Conectores útiles</h2>
+                <p><strong>Para empezar:</strong> En primer lugar...</p>
+                <p><strong>Para añadir:</strong> Además...</p>
+                <p><strong>Para contrastar:</strong> Sin embargo...</p>
+                <p><strong>Para concluir:</strong> En conclusión...</p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('En primer lugar. Además. Sin embargo. En conclusión.')">🔊 Escuchar conectores</button>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>📖 4. Texto avanzado</h2>
+                <p>
+                    El aprendizaje de una lengua extranjera representa una oportunidad para ampliar
+                    la visión del mundo. En el caso del español, su riqueza cultural y su presencia
+                    internacional lo convierten en una herramienta valiosa para la comunicación,
+                    el turismo, los estudios y el trabajo.
+                </p>
+                <br>
+                <p>
+                    Además, estudiar español permite comprender mejor la diversidad de los países
+                    hispanohablantes y establecer vínculos más profundos con sus tradiciones.
+                </p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('El aprendizaje de una lengua extranjera representa una oportunidad para ampliar la visión del mundo. En el caso del español, su riqueza cultural y su presencia internacional lo convierten en una herramienta valiosa para la comunicación, el turismo, los estudios y el trabajo.')">🔊 Escuchar texto</button>
+            </div>
+
+            <div class="seccion-tarjetas">
+                <h2>🎙️ 5. Debate</h2>
+                <p><strong>Tema:</strong> ¿Por qué es importante aprender idiomas hoy en día?</p>
+                <p><strong>Modelo de respuesta:</strong></p>
+                <p>
+                    En mi opinión, aprender idiomas es esencial porque facilita la comunicación,
+                    abre oportunidades profesionales y nos permite conocer otras culturas.
+                </p>
+                <br>
+                <button class="btn-audio-pequeno" onclick="reproducirTexto('En mi opinión, aprender idiomas es esencial porque facilita la comunicación, abre oportunidades profesionales y nos permite conocer otras culturas.')">🔊 Escuchar modelo</button>
+            </div>
+
+            <div class="seccion-quiz">
+                <h2>✅ 6. Ejercicio avanzado</h2>
+                <div class="quiz-box">
+                    <p class="pregunta">Elige el mejor conector para contrastar una idea:</p>
+                    <button class="quiz-btn" onclick="reproducirTexto('Correcto. Sin embargo sirve para contrastar una idea.')">Sin embargo</button>
+                    <button class="quiz-btn" onclick="reproducirTexto('No. Además sirve para añadir información.')">Además</button>
+                    <button class="quiz-btn" onclick="reproducirTexto('No. En conclusión sirve para cerrar una idea.')">En conclusión</button>
+                    <br><br>
+                    <details>
+                        <summary>Ver explicación</summary>
+                        <p><strong>Sin embargo</strong> se usa para contrastar una idea.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
 <script src="scripts/config.js"></script>
 <script src="scripts/contenido.js"></script>
 <script src="scripts/descripcion.js"></script>
 <script src="scripts/practica.js"></script>
+<script src="scripts/proteccion-acceso.js"></script>
+<script src="scripts/sesion.js"></script>
+
 </body>
 </html>

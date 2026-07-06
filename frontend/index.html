@@ -13,14 +13,16 @@
 
     <!-- NAVBAR -->
     <nav class="navbar-principal">
-        <a href="index.html" class="logo-contenedor">
-            <span class="logo-bandera-animada">🇪🇸</span>
-            <span>Español Fácil</span>
-        </a>
+        <div></div>
 
         <ul class="nav-links">
             <li><a href="index.html" class="active">Inicio</a></li>
             <li><a href="contacto.html">Contacto</a></li>
+            <li>
+                <a href="registro.html?nivel=basico" class="btn-registro-navbar">
+                    Registro único
+                </a>
+            </li>
         </ul>
     </nav>
 
@@ -28,10 +30,6 @@
     <header class="hero-barcelona">
         <div class="hero-capa-estetica">
             <div class="hero-contenido-elegante">
-
-                <div class="etiqueta-hero">
-                    ES Aprende • Practica • Habla
-                </div>
 
                 <h1 class="titulo-nubes">
                     Español <span>Fácil</span>
@@ -50,25 +48,58 @@
     </header>
 
     <!-- PROGRAMAS -->
-    <section class="seccion-home">
-        <h2 class="titulo-seccion">Nuestros Programas de Español</h2>
+    <section id="programas" class="seccion-home">
+        <div class="encabezado-programas-moderno">
+            <span class="etiqueta-plataforma">
+                Plataforma de aprendizaje
+            </span>
 
-        <p class="texto-intro-home">
-            Elige el programa que más se adapta a tu nivel. Al pulsar en un curso,
-            irás directamente al formulario de inscripción con el nivel seleccionado.
-        </p>
+            <h2 class="titulo-seccion">
+                Nuestros Programas de Español
+            </h2>
+
+            <p class="subtitulo-programas">
+                Elige un módulo y empieza a practicar español de forma visual, sencilla e interactiva.
+            </p>
+        </div>
 
         <div class="grid-cursos"></div>
     </section>
 
     <!-- MÉTODO -->
     <section class="seccion-home seccion-metodo">
-        <h2 class="titulo-seccion">Aprende español a tu ritmo</h2>
+        <div class="contenedor-metodo-moderno">
+            <span class="etiqueta-plataforma">
+                Método del curso
+            </span>
 
-        <p class="texto-intro-home">
-            Español Fácil está pensado para personas francófonas que quieren aprender español desde cero,
-            con un método simple, progresivo y fácil de seguir.
-        </p>
+            <h2 class="titulo-seccion">Aprende español a tu ritmo</h2>
+
+            <p class="texto-intro-home texto-metodo-centrado">
+                Español Fácil está pensado para personas francófonas que quieren aprender español desde cero,
+                con un método simple, progresivo y fácil de seguir.
+            </p>
+
+            <div class="bloques-metodo-home">
+                <div class="bloque-metodo">
+                    <span class="material-icons">visibility</span>
+                    <h3>Visual</h3>
+                    <p>Aprende con imágenes, tarjetas y ejemplos claros.</p>
+                </div>
+
+                <div class="bloque-metodo">
+                    <span class="material-icons">volume_up</span>
+                    <h3>Con sonido</h3>
+                    <p>Escucha palabras y frases para mejorar la pronunciación.</p>
+                </div>
+
+                <div class="bloque-metodo">
+                    <span class="material-icons">sports_esports</span>
+                    <h3>Interactivo</h3>
+                    <p>Practica con juegos, memoria, ejercicios y mini test.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- FOOTER -->

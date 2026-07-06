@@ -970,21 +970,193 @@ footer {
     }
 }
 /* ==================================================
-   AJUSTE FINAL SEGURO DEL MENÚ
-   Solo oculta logo pequeño y opción Cursos
+   AJUSTE FINAL HOME - ESPAÑOL FÁCIL
+   Menú limpio, registro único y sección moderna
    ================================================== */
 
-/* Quitar Español Fácil pequeño de arriba */
-.navbar-principal .logo-contenedor {
-    display: none !important;
-}
-
-/* Quitar Cursos del menú */
-.navbar-principal .nav-links a[href*="descripcion"] {
-    display: none !important;
-}
-
-/* Dejar Inicio y Contacto a la derecha */
+/* Menú principal */
 .navbar-principal {
-    justify-content: flex-end !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 18px 40px !important;
+    background: #ffffff !important;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Mostrar logo Español Fácil */
+.navbar-principal .logo-contenedor {
+    display: flex !important;
+}
+
+/* Enlaces del menú */
+.nav-links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 22px !important;
+}
+
+/* Botón Registro único */
+.btn-registro-navbar {
+    background: linear-gradient(135deg, #f97316, #facc15) !important;
+    color: #111827 !important;
+    padding: 10px 18px !important;
+    border-radius: 999px !important;
+    font-weight: 800 !important;
+    text-decoration: none !important;
+    box-shadow: 0 6px 16px rgba(249, 115, 22, 0.25) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.btn-registro-navbar:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 24px rgba(249, 115, 22, 0.35) !important;
+}
+
+/* Botón Ver módulos de la portada */
+.btn-hero-principal {
+    display: inline-block !important;
+    margin-top: 18px !important;
+    background: linear-gradient(135deg, #2563eb, #00bcd4) !important;
+    color: white !important;
+    padding: 13px 26px !important;
+    border-radius: 999px !important;
+    text-decoration: none !important;
+    font-weight: 800 !important;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.30) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.btn-hero-principal:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 14px 32px rgba(37, 99, 235, 0.40) !important;
+}
+
+/* Encabezado de programas */
+.encabezado-programas-moderno {
+    max-width: 950px !important;
+    margin: 0 auto 35px auto !important;
+    text-align: center !important;
+}
+
+.etiqueta-plataforma {
+    display: inline-block !important;
+    background: #e0f2fe !important;
+    color: #0369a1 !important;
+    padding: 7px 14px !important;
+    border-radius: 999px !important;
+    font-size: 0.85rem !important;
+    font-weight: 800 !important;
+    margin-bottom: 12px !important;
+    border: 1px solid #bae6fd !important;
+}
+
+.subtitulo-programas {
+    max-width: 720px !important;
+    margin: 10px auto 0 auto !important;
+    color: #64748b !important;
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+}
+
+/* Sección aprende a tu ritmo */
+.seccion-metodo {
+    padding-top: 40px !important;
+    padding-bottom: 70px !important;
+}
+
+.contenedor-metodo-moderno {
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    background: linear-gradient(135deg, #ffffff, #eef6ff) !important;
+    border-radius: 26px !important;
+    padding: 45px 35px !important;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.10) !important;
+    border: 1px solid #dbeafe !important;
+}
+
+.texto-metodo-centrado {
+    max-width: 780px !important;
+    margin: 0 auto 30px auto !important;
+    text-align: center !important;
+    color: #64748b !important;
+    line-height: 1.7 !important;
+}
+
+/* Tarjetas Visual / Sonido / Interactivo */
+.bloques-metodo-home {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 22px !important;
+    margin-top: 30px !important;
+}
+
+.bloque-metodo {
+    background: white !important;
+    padding: 30px 24px !important;
+    border-radius: 22px !important;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08) !important;
+    border: 1px solid #e2e8f0 !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+    text-align: center !important;
+}
+
+.bloque-metodo:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.14) !important;
+}
+
+.bloque-metodo .material-icons {
+    font-size: 3rem !important;
+    color: #2563eb !important;
+    background: #dbeafe !important;
+    padding: 16px !important;
+    border-radius: 20px !important;
+    margin-bottom: 15px !important;
+}
+
+.bloque-metodo h3 {
+    color: #0f172a !important;
+    font-size: 1.25rem !important;
+    margin-bottom: 10px !important;
+}
+
+.bloque-metodo p {
+    color: #64748b !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .navbar-principal {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+
+    .bloques-metodo-home {
+        grid-template-columns: 1fr !important;
+    }
+
+    .contenedor-metodo-moderno {
+        padding: 30px 20px !important;
+    }
+}
+.btn-volver-registro {
+    display: inline-block;
+    margin: 25px 0 0 35px;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 10px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 800;
+    border: 1px solid #bae6fd;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+}
+
+.btn-volver-registro:hover {
+    background: #bae6fd;
+    color: #075985;
 }

@@ -9,64 +9,113 @@
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 
-<body class="body-registro" style="min-height: 80vh; background: transparent; display: flex; justify-content: center; align-items: center;">
+<body>
 
-    <div class="formulario-container" id="registro-directo">
-        <div class="logo-form">Plataforma de Inscripción</div>
+    <main style="
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+    ">
 
-        <p style="margin-bottom: 20px; color: #666; text-align: center;">
-            Elige tu nivel y comienza a aprender español hoy mismo.
-        </p>
+        <section class="formulario-container" style="max-width: 560px; width: 100%;">
 
-        <form id="form-registro-spa">
+            <div style="text-align: center; margin-bottom: 25px;">
+                <span class="material-icons" style="
+                    font-size: 3rem;
+                    color: #2563eb;
+                    background: #dbeafe;
+                    padding: 16px;
+                    border-radius: 22px;
+                    margin-bottom: 12px;
+                ">
+                    how_to_reg
+                </span>
 
-            <div class="input-group form-grupo">
-                <label for="input-spa-nombre">Nombre completo *</label>
-                <input 
-                    type="text" 
-                    id="input-spa-nombre" 
-                    name="nombre" 
-                    class="form-control" 
-                    placeholder="Ej: Juan Pérez" 
-                    required
-                >
+                <h1 style="color: #1D4ED8; font-size: 1.7rem; margin-bottom: 8px;">
+                    Plataforma de Inscripción
+                </h1>
+
+                <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">
+                    Regístrate una sola vez para acceder a los módulos Básico,
+                    Intermedio y Avanzado.
+                </p>
             </div>
 
-            <div class="input-group form-grupo">
-                <label for="email">Correo electrónico *</label>
-                <input 
-                    type="email" 
-                    id="email" 
-                    name="email" 
-                    class="form-control" 
-                    placeholder="tu@correo.com" 
-                    required
-                >
+            <form id="form-registro-spa">
+
+                <div class="form-grupo">
+                    <label for="input-spa-nombre">Nombre completo *</label>
+                    <input
+                        type="text"
+                        id="input-spa-nombre"
+                        name="nombre"
+                        class="form-control"
+                        placeholder="Ej: Juan Pérez"
+                        required
+                    >
+                </div>
+
+                <div class="form-grupo">
+                    <label for="email">Correo electrónico *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="tu@correo.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-grupo">
+                    <label for="select-spa-nivel">Selecciona tu nivel de interés *</label>
+                    <select
+                        id="select-spa-nivel"
+                        name="nivel"
+                        class="form-control"
+                        required
+                    >
+                        <option value="basico">Básico (A1-A2)</option>
+                        <option value="intermedio">Intermedio (B1-B2)</option>
+                        <option value="avanzado">Avanzado (C1)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    Confirmar inscripción
+                </button>
+
+                <div id="feedback-registro-spa"></div>
+
+            </form>
+
+            <div style="
+                text-align: center;
+                margin-top: 25px;
+                padding-top: 20px;
+                border-top: 1px solid #e2e8f0;
+            ">
+                <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 12px;">
+                    ¿No quieres registrarte ahora?
+                </p>
+
+                <a href="index.html" style="
+                    color: #2563eb;
+                    font-weight: 800;
+                    text-decoration: none;
+                ">
+                    Volver al inicio
+                </a>
             </div>
 
-            <div class="input-group form-grupo">
-                <label for="select-spa-nivel">Selecciona tu nivel de interés *</label>
-                <select 
-                    id="select-spa-nivel" 
-                    name="nivel" 
-                    class="form-control" 
-                    required
-                >
-                    <option value="primeros-pasos">Introducción (Primeros Pasos)</option>
-                    <option value="basico">Básico (A1-A2)</option>
-                    <option value="intermedio">Intermedio (B1-B2)</option>
-                    <option value="avanzado">Avanzado (C1)</option>
-                </select>
-            </div>
+        </section>
 
-            <button type="submit" class="btn-enviar">
-                Confirmar Inscripción
-            </button>
-        </form>
-
-        <div id="feedback-registro-spa"></div>
-    </div>
+    </main>
 
     <script src="scripts/registro.js"></script>
+    <script src="scripts/sesion.js"></script>
+
 </body>
 </html>
