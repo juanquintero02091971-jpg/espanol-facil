@@ -1,35 +1,39 @@
+/* =====================================================
+   CERRAR SESIÓN - ESPAÑOL FÁCIL
+   Cierra la sesión sin mostrar aviso feo.
+===================================================== */
+
 document.addEventListener("DOMContentLoaded", () => {
-    const usuarioRegistrado = localStorage.getItem("usuarioRegistradoEsp") === "true";
+    const btnCerrarSesion = document.getElementById("btn-cerrar-sesion");
+    const usuarioActivo = document.getElementById("usuario-activo");
 
-    if (!usuarioRegistrado) return;
+    const nombreUsuario =
+        localStorage.getItem("nombreUsuarioEsp") ||
+        localStorage.getItem("nombreUsuario") ||
+        localStorage.getItem("usuario") ||
+        "Usuario conectado";
 
-    const nombreUsuario = localStorage.getItem("usuarioNombreEsp") || "Usuario";
+    if (usuarioActivo) {
+        usuarioActivo.textContent = nombreUsuario;
+    }
 
-    const barraSesion = document.createElement("div");
-    barraSesion.className = "barra-sesion-usuario";
+    if (btnCerrarSesion) {
+        btnCerrarSesion.addEventListener("click", () => {
+            localStorage.removeItem("usuarioRegistradoEsp");
+            localStorage.removeItem("nombreUsuarioEsp");
+            localStorage.removeItem("correoUsuarioEsp");
+            localStorage.removeItem("nivelSeleccionadoEsp");
 
-    barraSesion.innerHTML = `
-        <div class="barra-sesion-contenido">
-            <span class="texto-sesion-activa">
-                Sesión activa: <strong>${nombreUsuario}</strong>
-            </span>
+            localStorage.removeItem("usuarioRegistrado");
+            localStorage.removeItem("usuarioAutorizado");
+            localStorage.removeItem("accesoPermitido");
+            localStorage.removeItem("nivelSeleccionado");
+            localStorage.removeItem("nombreUsuario");
+            localStorage.removeItem("usuario");
+            localStorage.removeItem("nombre");
+            localStorage.removeItem("correoUsuario");
 
-            <button type="button" class="btn-salir-sesion">
-                Salir / cambiar usuario
-            </button>
-        </div>
-    `;
-
-    document.body.insertBefore(barraSesion, document.body.firstChild);
-
-    const botonSalir = barraSesion.querySelector(".btn-salir-sesion");
-
-    botonSalir.addEventListener("click", () => {
-        localStorage.removeItem("usuarioRegistradoEsp");
-        localStorage.removeItem("usuarioNombreEsp");
-        localStorage.removeItem("usuarioEmailEsp");
-        localStorage.removeItem("usuarioNivelEsp");
-
-        window.location.href = "index.html";
-    });
+            window.location.href = "index.html";
+        });
+    }
 });
